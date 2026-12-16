@@ -1,0 +1,16 @@
+{
+	"name": "df-azupro",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "eastus",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "8bbf079d-540a-4658-a171-91111b008dbd",
+		"tenantId": "3cf259a7-6d4c-44e3-bb12-5c2fdce207d2"
+	}
+}
